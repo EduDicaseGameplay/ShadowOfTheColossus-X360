@@ -26,8 +26,12 @@ Medido num Xbox 360 de verdade, em 512x448:
 
 | Sessão de jogo | Média | Mediana | Tempo em 15 fps ou mais | Tempo abaixo de 10 fps |
 |---|---|---|---|---|
-| Abertura, menus e Templo de Adoração (8 min) | 19,0 fps | 16,6 fps | 66% | 5% |
-| Abertura, campo aberto e a luta inteira com o primeiro colosso (18 min) | 15,9 fps | 14,4 fps | 44% | 6% |
+| Abertura, menus, Templo de Adoração e saída a cavalo para o campo aberto (8 min, versão mais recente) | 19,0 fps | 16,2 fps | 70% | 0% |
+| Abertura, campo aberto e a luta inteira com o primeiro colosso (18 min, versão anterior, ainda sem nova medição) | 15,9 fps | 14,4 fps | 44% | 6% |
+
+O trabalho mais recente foi nos momentos lentos. Nas mesmas cenas da abertura, a média subiu de 16,4 para 17,6 fps, e os 5 segundos mais lentos, de 7 para 11 fps.
+
+Em 1280x720, o campo aberto fica em cerca de 9 fps de média (de 7 a 10), então a resolução para jogar continua sendo 512x448.
 
 O fps varia conforme a região do mapa e o que você está fazendo: as lutas com os colossos e as áreas abertas pesam mais do que os lugares pequenos.
 
@@ -37,7 +41,7 @@ O fps varia conforme a região do mapa e o que você está fazendo: as lutas com
 - Os 5 idiomas originais (inglês, francês, alemão, italiano e espanhol) e mais o português do Brasil: menus, legendas, dicas e avisos
 - Ícones dos botões do Xbox 360 no lugar dos do PlayStation, em todos os idiomas
 - Tela larga em 16:9
-- 7 resoluções internas, da original 512x448 até 1280x720, trocadas durante o jogo (a recomendada é 512x448; as maiores só foram testadas em emulador até agora)
+- 7 resoluções internas, da original 512x448 até 1280x720, trocadas durante o jogo (a recomendada é 512x448; 1280x720 funciona no console, mas com cerca de metade da velocidade)
 - Jogo salvo num memory card virtual de PS2
 
 ## Controles

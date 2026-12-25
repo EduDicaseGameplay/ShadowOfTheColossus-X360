@@ -26,8 +26,12 @@ Measured on a real Xbox 360 at 512x448:
 
 | Play session | Average | Median | Time at 15 fps or more | Time below 10 fps |
 |---|---|---|---|---|
-| Opening, menus and Shrine of Worship (8 min) | 19.0 fps | 16.6 fps | 66% | 5% |
-| Opening, open field and the whole first colossus fight (18 min) | 15.9 fps | 14.4 fps | 44% | 6% |
+| Opening, menus, Shrine of Worship and riding out to the open field (8 min, latest build) | 19.0 fps | 16.2 fps | 70% | 0% |
+| Opening, open field and the whole first colossus fight (18 min, earlier build, not measured again yet) | 15.9 fps | 14.4 fps | 44% | 6% |
+
+The latest work went into the slow moments. In the same opening scenes, the average went from 16.4 to 17.6 fps and the slowest 5 seconds from 7 to 11 fps.
+
+At 1280x720 the open field averages about 9 fps (7 to 10), so 512x448 is still the resolution to play at.
 
 The frame rate varies with the region of the map and with what you are doing: colossus fights and wide open areas are heavier than small places.
 
@@ -37,7 +41,7 @@ The frame rate varies with the region of the map and with what you are doing: co
 - The 5 original languages (English, French, German, Italian and Spanish), plus Brazilian Portuguese: menus, subtitles, hints and messages
 - Xbox 360 button icons instead of the PlayStation ones, in every language
 - 16:9 widescreen
-- 7 internal resolutions, from the original 512x448 up to 1280x720, changed while you play (512x448 is the recommended one; the higher ones have only been tested in an emulator so far)
+- 7 internal resolutions, from the original 512x448 up to 1280x720, changed while you play (512x448 is the recommended one; 1280x720 works on the console, but at about half the speed)
 - Saves on a virtual PS2 memory card
 
 ## Controls
