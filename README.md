@@ -35,6 +35,10 @@ At 1280x720 the open field averages about 9 fps (7 to 10), so 512x448 is still t
 
 The frame rate varies with the region of the map and with what you are doing: colossus fights and wide open areas are heavier than small places.
 
+## Recent fixes
+
+- **Agro's steering:** a quick tap to one side could make the horse turn the opposite way first. It now follows both taps and holds. Confirmed on a real Xbox 360.
+
 ## Features
 
 - Runs from your own disc image, which is never modified

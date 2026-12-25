@@ -35,6 +35,10 @@ Em 1280x720, o campo aberto fica em cerca de 9 fps de média (de 7 a 10), então
 
 O fps varia conforme a região do mapa e o que você está fazendo: as lutas com os colossos e as áreas abertas pesam mais do que os lugares pequenos.
 
+## Correções recentes
+
+- **Movimentos do cavalo:** um toque rápido para um lado podia fazer o Agro virar primeiro para o lado contrário. Agora ele obedece no toque e segurando o analógico. Confirmado num Xbox 360 de verdade.
+
 ## Recursos
 
 - Roda a partir da imagem do seu próprio disco, que nunca é modificada
