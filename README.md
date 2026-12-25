@@ -26,17 +26,20 @@ Measured on a real Xbox 360 at 512x448:
 
 | Play session | Average | Median | Time at 15 fps or more | Time below 10 fps |
 |---|---|---|---|---|
-| Opening, menus, Shrine of Worship and riding out to the open field (8 min, latest build) | 19.0 fps | 16.2 fps | 70% | 0% |
+| Opening, Shrine of Worship, open field and the whole second colossus fight (12 min, latest build) | 18.1 fps | 15.6 fps | 64% | 5% |
+| Opening, menus, Shrine of Worship and riding out to the open field (8 min, earlier build) | 19.0 fps | 16.2 fps | 70% | 0% |
 | Opening, open field and the whole first colossus fight (18 min, earlier build, not measured again yet) | 15.9 fps | 14.4 fps | 44% | 6% |
 
-The latest work went into the slow moments. In the same opening scenes, the average went from 16.4 to 17.6 fps and the slowest 5 seconds from 7 to 11 fps.
+The latest build is mostly about smoothness. In the same opening scenes, the average went from 17.3 to 18.9 fps and the stutters (frames longer than 100 ms) from 41 to 17 per minute. In the second colossus fight they dropped from about 88 to 40 per minute. The slowest moment is now the death of that colossus, at 6 to 9 fps.
 
-At 1280x720 the open field averages about 9 fps (7 to 10), so 512x448 is still the resolution to play at.
+At 1280x720 the open field averaged about 9 fps (7 to 10) in an earlier build, not measured again yet, so 512x448 is still the resolution to play at.
 
 The frame rate varies with the region of the map and with what you are doing: colossus fights and wide open areas are heavier than small places.
 
 ## Recent fixes
 
+- **Smoother fights and opening:** drawing on the graphics chip got much lighter, and it no longer holds the game back at 512x448. Confirmed on a real Xbox 360.
+- **Bow:** aiming no longer goes wild. Confirmed on a real Xbox 360.
 - **Agro's steering:** a quick tap to one side could make the horse turn the opposite way first. It now follows both taps and holds. Confirmed on a real Xbox 360.
 
 ## Features
