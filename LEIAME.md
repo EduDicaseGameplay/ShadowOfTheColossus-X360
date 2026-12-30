@@ -14,33 +14,39 @@ Não é um emulador de PS2. O jogo é traduzido a partir do seu próprio disco p
 
 | | |
 |---|---|
-| ![Tela de título em português do Brasil](screenshots/01-title-screen.jpg) | ![Templo de Adoração](screenshots/02-shrine-of-worship.jpg) |
-| ![Cavalgando o Agro](screenshots/03-riding-agro.jpg) | ![O primeiro colosso](screenshots/04-first-colossus.jpg) |
-| ![Escalando o colosso](screenshots/05-climbing.jpg) | ![O golpe na marca](screenshots/06-colossus-sigil.jpg) |
+| ![Tela de título em português do Brasil](screenshots/01-title-screen.jpg) | ![Chegada ao Templo de Adoração](screenshots/02-arriving-at-the-shrine.jpg) |
+| ![Erguendo a espada](screenshots/03-raising-the-sword.jpg) | ![Saída para o campo aberto](screenshots/04-open-field.jpg) |
+| ![Cavalgando o Agro](screenshots/05-riding-agro.jpg) | ![Mirando com o arco](screenshots/06-aiming-the-bow.jpg) |
 
-*Capturado de um Xbox 360 de verdade, na resolução original do jogo, 512x448, em 16:9.*
+*Capturado de um Xbox 360 de verdade, com o jogo rodando em 1280x720.*
 
 ## Desempenho
 
-Medido num Xbox 360 de verdade, em 512x448:
+Medido num Xbox 360 de verdade em **1280x720**, sem contar menus e telas de carregamento:
 
-| Sessão de jogo | Média | Mediana | Tempo em 15 fps ou mais | Tempo abaixo de 10 fps |
-|---|---|---|---|---|
-| Abertura, Templo de Adoração, campo aberto e a luta inteira com o segundo colosso (12 min, versão mais recente) | 18,1 fps | 15,6 fps | 64% | 5% |
-| Abertura, menus, Templo de Adoração e saída a cavalo para o campo aberto (8 min, versão anterior) | 19,0 fps | 16,2 fps | 70% | 0% |
-| Abertura, campo aberto e a luta inteira com o primeiro colosso (18 min, versão anterior, ainda sem nova medição) | 15,9 fps | 14,4 fps | 44% | 6% |
+| Parte do jogo | Média | Do menor ao maior |
+|---|---|---|
+| Cutscene de abertura | 18,3 fps | 12 a 28 |
+| Templo de Adoração, cutscene | 16,5 fps | 13 a 23 |
+| Templo de Adoração, jogando | 16,5 fps | 15 a 19 |
+| Campo aberto a cavalo | **20,0 fps** | 18 a 21 |
+| Rochas, árvores e arco | **21,2 fps** | 18 a 24 |
+| Luta com o primeiro colosso (versão um pouco anterior) | 13.6 fps | 11 to 17 |
 
-A versão mais recente melhorou principalmente a fluidez. Nas mesmas cenas da abertura, a média subiu de 17,3 para 18,9 fps, e os engasgos (quadros com mais de 100 ms) caíram de 41 para 17 por minuto. Na luta com o segundo colosso, caíram de cerca de 88 para 40 por minuto. O momento mais lento agora é a morte desse colosso, entre 6 e 9 fps.
+Cada valor é a média de 5 segundos. Na sessão mais recente, 89% do tempo ficou em 15 fps ou mais, e nunca abaixo de 10. O momento mais lento medido até agora em 720p é a queda do primeiro colosso, com 8,4 fps na versão um pouco anterior.
 
-Em 1280x720, o campo aberto ficava em cerca de 9 fps de média (de 7 a 10) numa versão anterior, ainda sem nova medição, então a resolução para jogar continua sendo 512x448.
+Numa versão antiga, o campo aberto rodava a cerca de 9 fps em 1280x720. Agora roda a cerca de 20.
 
-O fps varia conforme a região do mapa e o que você está fazendo: as lutas com os colossos e as áreas abertas pesam mais do que os lugares pequenos.
+**Comparado com o PS2:** a Digital Foundry descreveu o original com saltos repentinos entre 30, 20 e 15 quadros por segundo ([Engadget, 2011, em inglês](https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html)). Fora das lutas, este port fica na maior parte do tempo na faixa de 15 a 20, desenhando quatro vezes mais pontos na tela (1280x720 em vez de 512x448). Os dois não foram medidos lado a lado.
+
+O fps varia conforme a região do mapa e o que você está fazendo: as lutas com os colossos são a parte mais pesada.
 
 ## Correções recentes
 
-- **Lutas e abertura mais fluidas:** o desenho na placa de vídeo ficou bem mais leve, e ela não segura mais o jogo em 512x448. Confirmado num Xbox 360 de verdade.
+- **Abertura mais fluida:** em 1280x720 o jogo agarrava nas trocas de cena. As paradas de 150 ms ou mais caíram de 14 para 3. Confirmado num Xbox 360 de verdade.
+- **Tiara do Wander:** não mostra mais riscos verdes quando vista de longe. Confirmado num Xbox 360 de verdade.
 - **Arco:** a mira não fica mais descontrolada. Confirmado num Xbox 360 de verdade.
-- **Movimentos do cavalo:** um toque rápido para um lado podia fazer o Agro virar primeiro para o lado contrário. Agora ele obedece no toque e segurando o analógico. Confirmado num Xbox 360 de verdade.
+- **Movimentos do cavalo:** o Agro obedece no toque rápido e segurando o analógico. Confirmado num Xbox 360 de verdade.
 
 ## Recursos
 
@@ -48,7 +54,8 @@ O fps varia conforme a região do mapa e o que você está fazendo: as lutas com
 - Os 5 idiomas originais (inglês, francês, alemão, italiano e espanhol) e mais o português do Brasil: menus, legendas, dicas e avisos
 - Ícones dos botões do Xbox 360 no lugar dos do PlayStation, em todos os idiomas
 - Tela larga em 16:9
-- 7 resoluções internas, da original 512x448 até 1280x720, trocadas durante o jogo (a recomendada é 512x448; 1280x720 funciona no console, mas com cerca de metade da velocidade)
+- 7 resoluções internas, da original 512x448 até 1280x720, trocadas durante o jogo (as menores são mais rápidas)
+- Vibração do controle
 - Jogo salvo num memory card virtual de PS2
 
 ## Controles
