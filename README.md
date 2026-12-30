@@ -32,7 +32,7 @@ Average frame rate in the same scene, the opening cutscene:
 |---|---|---|
 | 24 December 2026 | 14.0 fps | |
 | 25 December 2026 | 17.9 fps | |
-| 29 December 2026, first build of the day | 18.5 fps | 16.4 fps |
+| 29 December 2026, first builds of the day | 18.5 fps | 16.4 fps |
 | **29 December 2026, latest build** | **20.2 fps** | **17.9 fps** |
 
 HD now runs as well as the original resolution did four days earlier. Before that, on 21 December, a whole play session at 512x448 had a median of only about 7 fps (on a different route).

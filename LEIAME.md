@@ -32,7 +32,7 @@ Média de fps na mesma cena, a cutscene de abertura:
 |---|---|---|
 | 24 de dezembro de 2026 | 14,0 fps | |
 | 25 de dezembro de 2026 | 17,9 fps | |
-| 29 de dezembro de 2026, primeira versão do dia | 18,5 fps | 16,4 fps |
+| 29 de dezembro de 2026, primeiras versões do dia | 18,5 fps | 16,4 fps |
 | **29 de dezembro de 2026, versão mais recente** | **20,2 fps** | **17,9 fps** |
 
 O HD hoje roda tão bem quanto a resolução original rodava quatro dias antes. Antes disso, em 21 de dezembro, uma sessão inteira em 512x448 tinha mediana de só uns 7 fps (em outro trajeto).
