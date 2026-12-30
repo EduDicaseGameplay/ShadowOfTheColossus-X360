@@ -33,28 +33,30 @@ Média de fps na mesma cena, a cutscene de abertura:
 | 24 de dezembro de 2026 | 14,0 fps | |
 | 25 de dezembro de 2026 | 17,9 fps | |
 | 29 de dezembro de 2026, primeiras versões do dia | 18,5 fps | 16,4 fps |
-| **29 de dezembro de 2026, versão mais recente** | **20,2 fps** | **17,9 fps** |
+| 29 de dezembro de 2026, última versão do dia | 20,2 fps | 17,9 fps |
+| **30 de dezembro de 2026** | **22,0 fps** | **19,1 fps** |
 
-O HD hoje roda tão bem quanto a resolução original rodava quatro dias antes. Antes disso, em 21 de dezembro, uma sessão inteira em 512x448 tinha mediana de só uns 7 fps (em outro trajeto).
+O HD hoje roda um pouco mais rápido do que a resolução original rodava cinco dias antes. Antes disso, em 21 de dezembro, uma sessão inteira em 512x448 tinha mediana de só uns 7 fps (em outro trajeto).
 
-O campo aberto em 1280x720 foi de cerca de 9 fps, numa versão antiga, para cerca de 20 agora.
+O campo aberto em 1280x720 foi de cerca de 9 fps, numa versão antiga, para mais de 20 agora.
 
-### Resolução original e HD, versão mais recente
+### Resolução original e HD, 30 de dezembro de 2026
 
 O mesmo trajeto jogado duas vezes, uma em cada resolução:
 
 | Parte do jogo | 512x448 (original) | 1280x720 (HD) |
 |---|---|---|
-| Cutscene de abertura | 20,2 fps | 17,9 fps |
-| Templo de Adoração, cutscene | 19,9 fps | 16,6 fps |
-| Templo de Adoração, jogando | 16,7 fps | 16,6 fps |
-| Campo aberto a cavalo | 21,4 fps | 19,9 fps |
-| Rochas, árvores e arco | 25,2 fps | 21,1 fps |
-| **Trajeto inteiro** | **20,1 fps** | **17,7 fps** |
-| Momento mais lento | 12,5 fps | 11,6 fps |
-| Tempo em 15 fps ou mais | 96% | 88% |
+| Cutscene de abertura | 22,0 fps | 19,1 fps |
+| Templo de Adoração, cutscene | 21,9 fps | 19,5 fps |
+| Templo de Adoração, jogando | 17,1 fps | 16,8 fps |
+| Campo aberto, rochas e arco | 23,5 fps | 22,8 fps |
+| **Os quatro juntos** | **21,8 fps** | **19,6 fps** |
+| Momento mais lento | 14,4 fps | 14,0 fps |
+| Tempo em 15 fps ou mais | 99% | 94% |
 
-O HD desenha quatro vezes mais pontos na tela e custa só cerca de 12% da velocidade. A resolução original não é muito mais rápida porque a placa de vídeo deixou de ser o limite nela: quem limita é o processador, que tem quase o mesmo trabalho nas duas.
+A coluna 512x448 é da versão logo antes da mais recente. A única mudança desde então é uma correção para o HD.
+
+O HD desenha quatro vezes mais pontos na tela e custa só cerca de 10% da velocidade. A resolução original não é muito mais rápida porque a placa de vídeo não é o limite nela: quem limita é o processador, que tem quase o mesmo trabalho nas duas.
 
 As lutas com os colossos pesam mais. A primeira teve média de 13,6 fps em 1280x720 numa versão um pouco anterior, com 8,4 fps no momento mais lento, a queda do colosso. Ainda não foram medidas na versão mais recente.
 
@@ -66,6 +68,7 @@ A Digital Foundry descreveu o original com saltos repentinos entre 30, 20 e 15 q
 
 ## Correções recentes
 
+- **Quedas em HD:** uma proteção podia passar, por engano, parte do desenho da placa de vídeo para o processador, e o jogo caía para cerca de 9 fps. Nas mesmas cenas, agora ele fica em 14 fps ou mais. Confirmado num Xbox 360 de verdade.
 - **Abertura mais fluida:** em 1280x720 o jogo agarrava nas trocas de cena. As paradas de 150 ms ou mais caíram de 14 para 3. Confirmado num Xbox 360 de verdade.
 - **Tiara do Wander:** não mostra mais riscos verdes quando vista de longe. Confirmado num Xbox 360 de verdade.
 - **Arco:** a mira não fica mais descontrolada. Confirmado num Xbox 360 de verdade.

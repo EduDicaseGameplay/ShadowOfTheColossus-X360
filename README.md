@@ -33,28 +33,30 @@ Average frame rate in the same scene, the opening cutscene:
 | 24 December 2026 | 14.0 fps | |
 | 25 December 2026 | 17.9 fps | |
 | 29 December 2026, first builds of the day | 18.5 fps | 16.4 fps |
-| **29 December 2026, latest build** | **20.2 fps** | **17.9 fps** |
+| 29 December 2026, last build of the day | 20.2 fps | 17.9 fps |
+| **30 December 2026** | **22.0 fps** | **19.1 fps** |
 
-HD now runs as well as the original resolution did four days earlier. Before that, on 21 December, a whole play session at 512x448 had a median of only about 7 fps (on a different route).
+HD now runs a little faster than the original resolution did five days earlier. Before that, on 21 December, a whole play session at 512x448 had a median of only about 7 fps (on a different route).
 
-The open field at 1280x720 went from about 9 fps in an old build to about 20 now.
+The open field at 1280x720 went from about 9 fps in an old build to more than 20 now.
 
-### Original resolution and HD, latest build
+### Original resolution and HD, 30 December 2026
 
 The same route played twice, once in each resolution:
 
 | Part of the game | 512x448 (original) | 1280x720 (HD) |
 |---|---|---|
-| Opening cutscene | 20.2 fps | 17.9 fps |
-| Shrine of Worship, cutscene | 19.9 fps | 16.6 fps |
-| Shrine of Worship, playing | 16.7 fps | 16.6 fps |
-| Riding across the open field | 21.4 fps | 19.9 fps |
-| Rocks, trees and bow | 25.2 fps | 21.1 fps |
-| **Whole route** | **20.1 fps** | **17.7 fps** |
-| Lowest moment | 12.5 fps | 11.6 fps |
-| Time at 15 fps or more | 96% | 88% |
+| Opening cutscene | 22.0 fps | 19.1 fps |
+| Shrine of Worship, cutscene | 21.9 fps | 19.5 fps |
+| Shrine of Worship, playing | 17.1 fps | 16.8 fps |
+| Open field, rocks and bow | 23.5 fps | 22.8 fps |
+| **All four together** | **21.8 fps** | **19.6 fps** |
+| Lowest moment | 14.4 fps | 14.0 fps |
+| Time at 15 fps or more | 99% | 94% |
 
-HD draws four times as many pixels and costs only about 12% of the speed. The original resolution isn't much faster because the graphics chip is no longer what limits it: the processor is, and it has almost the same work to do in both.
+The 512x448 column comes from the build just before the latest one. The only change since then is a fix for HD.
+
+HD draws four times as many pixels and costs only about 10% of the speed. The original resolution isn't much faster because the graphics chip isn't what limits it: the processor is, and it has almost the same work to do in both.
 
 Colossus fights are heavier. The first one averaged 13.6 fps at 1280x720 in a slightly earlier build, with a lowest moment of 8.4 fps when the colossus falls. They haven't been measured in the latest build yet.
 
@@ -66,6 +68,7 @@ Digital Foundry described the original as having "sudden lurches between 30, 20 
 
 ## Recent fixes
 
+- **Slowdowns in HD:** a safety check could wrongly move part of the drawing from the graphics chip to the processor, and the game dropped to about 9 fps. In the same scenes it now stays at 14 fps or more. Confirmed on a real Xbox 360.
 - **Smoother opening:** at 1280x720 the game used to stall at the scene changes. Stalls of 150 ms or more went from 14 to 3. Confirmed on a real Xbox 360.
 - **Wander's headband:** it no longer shows green lines when seen from a distance. Confirmed on a real Xbox 360.
 - **Bow:** aiming no longer goes wild. Confirmed on a real Xbox 360.
