@@ -22,24 +22,47 @@ Não é um emulador de PS2. O jogo é traduzido a partir do seu próprio disco p
 
 ## Desempenho
 
-Medido num Xbox 360 de verdade em **1280x720**, sem contar menus e telas de carregamento:
+Tudo abaixo foi medido num Xbox 360 de verdade.
 
-| Parte do jogo | Média | Do menor ao maior |
+### Antes e agora
+
+Média de fps na mesma cena, a cutscene de abertura:
+
+| Versão | 512x448 (original) | 1280x720 (HD) |
 |---|---|---|
-| Cutscene de abertura | 18,3 fps | 12 a 28 |
-| Templo de Adoração, cutscene | 16,5 fps | 13 a 23 |
-| Templo de Adoração, jogando | 16,5 fps | 15 a 19 |
-| Campo aberto a cavalo | **20,0 fps** | 18 a 21 |
-| Rochas, árvores e arco | **21,2 fps** | 18 a 24 |
-| Luta com o primeiro colosso (versão um pouco anterior) | 13.6 fps | 11 to 17 |
+| 24 de dezembro de 2026 | 14,0 fps | |
+| 25 de dezembro de 2026 | 17,9 fps | |
+| 29 de dezembro de 2026, primeira versão do dia | 18,5 fps | 16,4 fps |
+| **29 de dezembro de 2026, versão mais recente** | **20,2 fps** | **17,9 fps** |
 
-Cada valor é a média de 5 segundos. Na sessão mais recente, 89% do tempo ficou em 15 fps ou mais, e nunca abaixo de 10. O momento mais lento medido até agora em 720p é a queda do primeiro colosso, com 8,4 fps na versão um pouco anterior.
+O HD hoje roda tão bem quanto a resolução original rodava quatro dias antes. Antes disso, em 21 de dezembro, uma sessão inteira em 512x448 tinha mediana de só uns 7 fps (em outro trajeto).
 
-Numa versão antiga, o campo aberto rodava a cerca de 9 fps em 1280x720. Agora roda a cerca de 20.
+O campo aberto em 1280x720 foi de cerca de 9 fps, numa versão antiga, para cerca de 20 agora.
 
-**Comparado com o PS2:** a Digital Foundry descreveu o original com saltos repentinos entre 30, 20 e 15 quadros por segundo ([Engadget, 2011, em inglês](https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html)). Fora das lutas, este port fica na maior parte do tempo na faixa de 15 a 20, desenhando quatro vezes mais pontos na tela (1280x720 em vez de 512x448). Os dois não foram medidos lado a lado.
+### Resolução original e HD, versão mais recente
 
-O fps varia conforme a região do mapa e o que você está fazendo: as lutas com os colossos são a parte mais pesada.
+O mesmo trajeto jogado duas vezes, uma em cada resolução:
+
+| Parte do jogo | 512x448 (original) | 1280x720 (HD) |
+|---|---|---|
+| Cutscene de abertura | 20,2 fps | 17,9 fps |
+| Templo de Adoração, cutscene | 19,9 fps | 16,6 fps |
+| Templo de Adoração, jogando | 16,7 fps | 16,6 fps |
+| Campo aberto a cavalo | 21,4 fps | 19,9 fps |
+| Rochas, árvores e arco | 25,2 fps | 21,1 fps |
+| **Trajeto inteiro** | **20,1 fps** | **17,7 fps** |
+| Momento mais lento | 12,5 fps | 11,6 fps |
+| Tempo em 15 fps ou mais | 96% | 88% |
+
+O HD desenha quatro vezes mais pontos na tela e custa só cerca de 12% da velocidade. A resolução original não é muito mais rápida porque a placa de vídeo deixou de ser o limite nela: quem limita é o processador, que tem quase o mesmo trabalho nas duas.
+
+As lutas com os colossos pesam mais. A primeira teve média de 13,6 fps em 1280x720 numa versão um pouco anterior, com 8,4 fps no momento mais lento, a queda do colosso. Ainda não foram medidas na versão mais recente.
+
+*Cada valor é a média de 5 segundos. Ficam de fora menus, telas de carregamento e tudo acima de 30 fps.*
+
+### Comparado com o PS2
+
+A Digital Foundry descreveu o original com saltos repentinos entre 30, 20 e 15 quadros por segundo ([Engadget, 2011, em inglês](https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html)). Os dois não foram medidos lado a lado.
 
 ## Correções recentes
 
@@ -54,7 +77,7 @@ O fps varia conforme a região do mapa e o que você está fazendo: as lutas com
 - Os 5 idiomas originais (inglês, francês, alemão, italiano e espanhol) e mais o português do Brasil: menus, legendas, dicas e avisos
 - Ícones dos botões do Xbox 360 no lugar dos do PlayStation, em todos os idiomas
 - Tela larga em 16:9
-- 7 resoluções internas, da original 512x448 até 1280x720, trocadas durante o jogo (as menores são mais rápidas)
+- 7 resoluções internas, da original 512x448 até 1280x720, trocadas durante o jogo
 - Vibração do controle
 - Jogo salvo num memory card virtual de PS2
 

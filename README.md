@@ -22,24 +22,47 @@ It isn't a PS2 emulator. The game is translated from your own disc into a native
 
 ## Performance
 
-Measured on a real Xbox 360 at **1280x720**, with menus and loading screens left out:
+Everything below was measured on a real Xbox 360.
 
-| Part of the game | Average | Lowest to highest |
+### Before and now
+
+Average frame rate in the same scene, the opening cutscene:
+
+| Build | 512x448 (original) | 1280x720 (HD) |
 |---|---|---|
-| Opening cutscene | 18.3 fps | 12 to 28 |
-| Shrine of Worship, cutscene | 16.5 fps | 13 to 23 |
-| Shrine of Worship, playing | 16.5 fps | 15 to 19 |
-| Riding across the open field | **20.0 fps** | 18 to 21 |
-| Rocks, trees and bow | **21.2 fps** | 18 to 24 |
-| First colossus fight (slightly earlier build) | 13.6 fps | 11 to 17 |
+| 24 December 2026 | 14.0 fps | |
+| 25 December 2026 | 17.9 fps | |
+| 29 December 2026, first build of the day | 18.5 fps | 16.4 fps |
+| **29 December 2026, latest build** | **20.2 fps** | **17.9 fps** |
 
-Each value is an average over 5 seconds. In the latest session, 89% of the time was at 15 fps or more and it never went below 10. The slowest moment measured so far at 720p is the fall of the first colossus, at 8.4 fps in the slightly earlier build.
+HD now runs as well as the original resolution did four days earlier. Before that, on 21 December, a whole play session at 512x448 had a median of only about 7 fps (on a different route).
 
-In an old build the open field ran at about 9 fps at 1280x720. It now runs at about 20.
+The open field at 1280x720 went from about 9 fps in an old build to about 20 now.
 
-**Compared with the PS2:** Digital Foundry described the original as having "sudden lurches between 30, 20 and 15 frames per second" ([Engadget, 2011](https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html)). Outside the colossus fights, this port is mostly in the 15 to 20 range while drawing four times as many pixels (1280x720 instead of 512x448). The two were not measured side by side.
+### Original resolution and HD, latest build
 
-The frame rate varies with the region of the map and with what you are doing: colossus fights are the heaviest part.
+The same route played twice, once in each resolution:
+
+| Part of the game | 512x448 (original) | 1280x720 (HD) |
+|---|---|---|
+| Opening cutscene | 20.2 fps | 17.9 fps |
+| Shrine of Worship, cutscene | 19.9 fps | 16.6 fps |
+| Shrine of Worship, playing | 16.7 fps | 16.6 fps |
+| Riding across the open field | 21.4 fps | 19.9 fps |
+| Rocks, trees and bow | 25.2 fps | 21.1 fps |
+| **Whole route** | **20.1 fps** | **17.7 fps** |
+| Lowest moment | 12.5 fps | 11.6 fps |
+| Time at 15 fps or more | 96% | 88% |
+
+HD draws four times as many pixels and costs only about 12% of the speed. The original resolution isn't much faster because the graphics chip is no longer what limits it: the processor is, and it has almost the same work to do in both.
+
+Colossus fights are heavier. The first one averaged 13.6 fps at 1280x720 in a slightly earlier build, with a lowest moment of 8.4 fps when the colossus falls. They haven't been measured in the latest build yet.
+
+*Each value is an average over 5 seconds. Menus, loading screens and anything above 30 fps are left out.*
+
+### Compared with the PS2
+
+Digital Foundry described the original as having "sudden lurches between 30, 20 and 15 frames per second" ([Engadget, 2011](https://www.engadget.com/2011-09-08-eurogamer-compares-ico-shadow-of-the-colossus-ps2-and-ps3-incar.html)). The two were not measured side by side.
 
 ## Recent fixes
 
@@ -54,7 +77,7 @@ The frame rate varies with the region of the map and with what you are doing: co
 - The 5 original languages (English, French, German, Italian and Spanish), plus Brazilian Portuguese: menus, subtitles, hints and messages
 - Xbox 360 button icons instead of the PlayStation ones, in every language
 - 16:9 widescreen
-- 7 internal resolutions, from the original 512x448 up to 1280x720, changed while you play (the lower ones are faster)
+- 7 internal resolutions, from the original 512x448 up to 1280x720, changed while you play
 - Controller vibration
 - Saves on a virtual PS2 memory card
 
