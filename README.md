@@ -34,11 +34,28 @@ Average frame rate in the same scene, the opening cutscene:
 | 25 December 2026 | 17.9 fps | |
 | 29 December 2026, first builds of the day | 18.5 fps | 16.4 fps |
 | 29 December 2026, last build of the day | 20.2 fps | 17.9 fps |
-| **30 December 2026** | **22.0 fps** | **19.1 fps** |
+| 30 December 2026 | 22.0 fps | 19.1 fps |
+| **31 December 2026** | not measured yet | **21.2 fps** |
 
-HD now runs a little faster than the original resolution did five days earlier. Before that, on 21 December, a whole play session at 512x448 had a median of only about 7 fps (on a different route).
+HD now runs faster than the original resolution did six days earlier. Before that, on 21 December, a whole play session at 512x448 had a median of only about 7 fps (on a different route).
 
 The open field at 1280x720 went from about 9 fps in an old build to more than 20 now.
+
+### HD now, 31 December 2026
+
+One play session at 1280x720, from the opening to the second colossus:
+
+| Part of the game | Average | Lowest |
+|---|---|---|
+| Opening cutscene | 21.2 fps | 13.5 fps |
+| Shrine of Worship, playing | 16.9 fps | 16.2 fps |
+| Riding Agro across the field and the canyon | 22.2 fps | 19.0 fps |
+| Second colossus, fighting on the ground | 18.4 fps | 17.4 fps |
+| Second colossus, climbing | 17.4 fps | 15.9 fps |
+
+From the shrine to the fight, every measurement was above 15 fps.
+
+The first colossus fight went from 13.6 to 18.4 fps at 1280x720 (measured in the build just before this one). The heaviest moment is still a colossus falling: it averaged 11.6 fps in that build, with a low of 10.8 (8.4 before). The latest build has a change for that scene, not measured on the console yet.
 
 ### Original resolution and HD, 30 December 2026
 
@@ -58,8 +75,6 @@ The 512x448 column comes from the build just before the latest one. The only cha
 
 HD draws four times as many pixels and costs only about 10% of the speed. The original resolution isn't much faster because the graphics chip isn't what limits it: the processor is, and it has almost the same work to do in both.
 
-Colossus fights are heavier. The first one averaged 13.6 fps at 1280x720 in a slightly earlier build, with a lowest moment of 8.4 fps when the colossus falls. They haven't been measured in the latest build yet.
-
 *Each value is an average over 5 seconds. Menus, loading screens and anything above 30 fps are left out.*
 
 ### Compared with the PS2
@@ -68,6 +83,9 @@ Digital Foundry described the original as having "sudden lurches between 30, 20 
 
 ## Recent fixes
 
+- **Smoother colossus fights in HD:** shadows hidden behind other things are no longer drawn, and the processor spends much less time waiting for the graphics chip. Confirmed on a real Xbox 360.
+- **Shorter stalls at scene changes:** riding from one area to another used to stop the game for 0.2 to 0.3 seconds, and now it is about 0.15. Confirmed on a real Xbox 360. One stall of about half a second remains in the opening, at the cut to the rain.
+- **Saving:** the screen freezes for about half as long as before, and a game saved this way loads correctly. Confirmed on a real Xbox 360.
 - **Slowdowns in HD:** a safety check could wrongly move part of the drawing from the graphics chip to the processor, and the game dropped to about 9 fps. In the same scenes it now stays at 14 fps or more. Confirmed on a real Xbox 360.
 - **Smoother opening:** at 1280x720 the game used to stall at the scene changes. Stalls of 150 ms or more went from 14 to 3. Confirmed on a real Xbox 360.
 - **Wander's headband:** it no longer shows green lines when seen from a distance. Confirmed on a real Xbox 360.

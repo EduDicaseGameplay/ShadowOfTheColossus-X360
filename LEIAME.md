@@ -34,11 +34,28 @@ Média de fps na mesma cena, a cutscene de abertura:
 | 25 de dezembro de 2026 | 17,9 fps | |
 | 29 de dezembro de 2026, primeiras versões do dia | 18,5 fps | 16,4 fps |
 | 29 de dezembro de 2026, última versão do dia | 20,2 fps | 17,9 fps |
-| **30 de dezembro de 2026** | **22,0 fps** | **19,1 fps** |
+| 30 de dezembro de 2026 | 22,0 fps | 19,1 fps |
+| **31 de dezembro de 2026** | ainda não medido | **21,2 fps** |
 
-O HD hoje roda um pouco mais rápido do que a resolução original rodava cinco dias antes. Antes disso, em 21 de dezembro, uma sessão inteira em 512x448 tinha mediana de só uns 7 fps (em outro trajeto).
+O HD hoje roda mais rápido do que a resolução original rodava seis dias antes. Antes disso, em 21 de dezembro, uma sessão inteira em 512x448 tinha mediana de só uns 7 fps (em outro trajeto).
 
 O campo aberto em 1280x720 foi de cerca de 9 fps, numa versão antiga, para mais de 20 agora.
+
+### HD agora, 31 de dezembro de 2026
+
+Uma sessão em 1280x720, da abertura até o segundo colosso:
+
+| Parte do jogo | Média | Mínimo |
+|---|---|---|
+| Cutscene de abertura | 21,2 fps | 13,5 fps |
+| Templo de Adoração, jogando | 16,9 fps | 16,2 fps |
+| A cavalo pelo campo e pelo desfiladeiro | 22,2 fps | 19,0 fps |
+| Segundo colosso, lutando no chão | 18,4 fps | 17,4 fps |
+| Segundo colosso, escalando | 17,4 fps | 15,9 fps |
+
+Do templo até a luta, todas as medições ficaram acima de 15 fps.
+
+A luta com o primeiro colosso foi de 13,6 para 18,4 fps em 1280x720 (medida na versão logo antes desta). O momento mais pesado ainda é a queda de um colosso: média de 11,6 fps naquela versão, com mínimo de 10,8 (antes, 8,4). A versão mais recente tem uma mudança para essa cena, ainda não medida no console.
 
 ### Resolução original e HD, 30 de dezembro de 2026
 
@@ -58,8 +75,6 @@ A coluna 512x448 é da versão logo antes da mais recente. A única mudança des
 
 O HD desenha quatro vezes mais pontos na tela e custa só cerca de 10% da velocidade. A resolução original não é muito mais rápida porque a placa de vídeo não é o limite nela: quem limita é o processador, que tem quase o mesmo trabalho nas duas.
 
-As lutas com os colossos pesam mais. A primeira teve média de 13,6 fps em 1280x720 numa versão um pouco anterior, com 8,4 fps no momento mais lento, a queda do colosso. Ainda não foram medidas na versão mais recente.
-
 *Cada valor é a média de 5 segundos. Ficam de fora menus, telas de carregamento e tudo acima de 30 fps.*
 
 ### Comparado com o PS2
@@ -68,6 +83,9 @@ A Digital Foundry descreveu o original com saltos repentinos entre 30, 20 e 15 q
 
 ## Correções recentes
 
+- **Lutas mais fluidas em HD:** sombras escondidas atrás de outras coisas não são mais desenhadas, e o processador passa bem menos tempo esperando a placa de vídeo. Confirmado num Xbox 360 de verdade.
+- **Paradas menores nas trocas de cena:** passar de uma região para outra parava o jogo por 0,2 a 0,3 segundo, e agora são cerca de 0,15. Confirmado num Xbox 360 de verdade. Ainda resta uma parada de cerca de meio segundo na abertura, no corte para a chuva.
+- **Salvar:** a tela congela por cerca de metade do tempo de antes, e um jogo salvo assim carrega normalmente. Confirmado num Xbox 360 de verdade.
 - **Quedas em HD:** uma proteção podia passar, por engano, parte do desenho da placa de vídeo para o processador, e o jogo caía para cerca de 9 fps. Nas mesmas cenas, agora ele fica em 14 fps ou mais. Confirmado num Xbox 360 de verdade.
 - **Abertura mais fluida:** em 1280x720 o jogo agarrava nas trocas de cena. As paradas de 150 ms ou mais caíram de 14 para 3. Confirmado num Xbox 360 de verdade.
 - **Tiara do Wander:** não mostra mais riscos verdes quando vista de longe. Confirmado num Xbox 360 de verdade.
